@@ -4,6 +4,7 @@
   --bg: #f1f5f7; --card: #ffffff; --text: #12222b; --body: #4a5a63; --faint: #66767f;
   --line: #e0e8ec; --accent: #c04b2e; --soft: #fbe3db; --band: #12384a;
   --p1: #12384a; --p2: #c04b2e; --p3: #2f6f86; --p4: #7a2f1f;
+  --tint: #dceaf0; --tint-ink: #3e5a66;
 }
 [data-theme="teal"] {
   --bg: #e9f1f1; --card: #ffffff; --text: #122426; --body: #495c5e; --faint: #7a8c8e;
@@ -228,6 +229,18 @@ img { display: block; max-width: 100%; }
   .water__content { padding: 40px 24px; }
   .case__cover { height: 300px; }
 }
+
+/* ── Timeline: big outlined years ──────────────────────────── */
+.years { border-radius: 32px; background: var(--tint, var(--soft)); padding: 48px 56px; }
+.years__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 40px; }
+.years__head h2 { margin: 0; font-size: 40px; font-weight: 600; letter-spacing: -0.035em; }
+.years__head a { color: var(--text); font-weight: 500; }
+.years__cols { display: flex; flex-wrap: wrap; gap: 40px; }
+.years__col { flex: 1 1 260px; display: flex; flex-direction: column; gap: 18px; }
+.years__num { font-size: 120px; font-weight: 600; line-height: 0.8; letter-spacing: -0.04em; color: transparent; -webkit-text-stroke: 1.5px var(--p3); }
+.years__role { margin: 0; font-size: 20px; font-weight: 600; }
+.years__org { margin: 4px 0 0; font-size: 15px; color: var(--tint-ink, var(--body)); }
+@media (max-width: 860px) { .years { padding: 32px; } .years__num { font-size: 88px; } }
 
 /* ── Contact (minimal) ─────────────────────────────────────── */
 .contact { flex: 1 1 auto; min-height: 380px; margin-top: 32px; padding: 56px 24px 24px; border-top: 2px solid var(--text); display: flex; flex-direction: column; justify-content: space-between; gap: 40px; }

@@ -99,12 +99,13 @@ export const site = {
     },
   ],
 
+  // The timeline, grouped by the year each role started.
   path: [
-    { when: "2023 – 2026", role: "Lead Instructor", org: "Mathnasium · led K–12 instruction" },
-    { when: "Summer 2025", role: "Capstone, MIT BWSI", org: "GALS CPU + spiking neural net on FPGA" },
-    { when: "Nov 2025 – Jan 2026", role: "Rising Scholar", org: "Mantis AI · MIT CSAIL" },
-    { when: "June 2026 – now", role: "Student Researcher", org: "Lifestyles Lab · Ohio State" },
-    { when: "Sep 2026 – now", role: "Consultant", org: "Illinois Business Consulting" },
+    { year: "2023", when: "Feb 2023 – Aug 2026", role: "Lead Instructor", org: "Mathnasium" },
+    { year: "2025", when: "Summer 2025", role: "Capstone", org: "MIT Beaver Works" },
+    { year: "2025", when: "Nov 2025 – Jan 2026", role: "Rising Scholar", org: "Mantis AI · MIT CSAIL" },
+    { year: "2026", when: "June 2026 – now", role: "Student Researcher", org: "Lifestyles Lab · Ohio State" },
+    { year: "2026", when: "Sep 2026 – now", role: "Consultant", org: "Illinois Business Consulting" },
   ],
 };
 

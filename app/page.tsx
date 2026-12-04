@@ -12,6 +12,8 @@ const sections = [
   { id: "path", label: "Experience and contact" },
 ];
 
+const years = Array.from(new Set(site.path.map((p) => p.year)));
+
 export default function Home() {
   return (
     <main className="snap-page">
@@ -57,22 +59,31 @@ export default function Home() {
 
       {/* Screen 3: timeline + water ribbon */}
       <Reveal id="path" label="Experience and contact">
-        <div className="path card">
-          <div className="section-head">
+        <div className="years">
+          <div className="years__head">
             <h2 className="display">The path so far</h2>
             <a href={site.links.resume || site.links.linkedin}>Full résumé →</a>
           </div>
-          <ol className="path__list">
-            {site.path.map((s) => (
-              <li key={s.role}>
-                <span className="node" aria-hidden="true" />
-                <p className="when">{s.when}</p>
-                <p className="role display">{s.role}</p>
-                <p className="org">{s.org}</p>
-              </li>
+          <div className="years__cols">
+            {years.map((y) => (
+              <div key={y} className="years__col">
+                <span className="years__num display" aria-hidden="true">{y}</span>
+                <h3 className="sr-only">{y}</h3>
+                {site.path
+                  .filter((p) => p.year === y)
+                  .map((p) => (
+                    <div key={p.role} className="years__item">
+                      <p className="years__role">{p.role}</p>
+                      <p className="years__org">
+                        {p.org} · {p.when}
+                      </p>
+                    </div>
+                  ))}
+              </div>
             ))}
-          </ol>
+          </div>
         </div>
+
         <section id="contact" className="contact" aria-label="Contact">
           <div className="contact__main">
             <h2 className="display">
