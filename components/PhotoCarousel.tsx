@@ -3,9 +3,9 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
-type Slide = { src: string; title: string; caption: string };
+import type { Slide } from "@/content/site";
 
-/** Cross-fades through photos every few seconds; pauses on hover. */
+/** Cross-fades through highlight cards (or photos) every few seconds; pauses on hover. */
 export default function PhotoCarousel({ slides, interval = 4000 }: { slides: Slide[]; interval?: number }) {
   const [i, setI] = useState(0);
   const paused = useRef(false);
@@ -26,7 +26,7 @@ export default function PhotoCarousel({ slides, interval = 4000 }: { slides: Sli
       className="carousel"
       role="region"
       aria-roledescription="carousel"
-      aria-label="Photos"
+      aria-label="Highlights"
       onMouseEnter={() => (paused.current = true)}
       onMouseLeave={() => (paused.current = false)}
     >
@@ -35,7 +35,9 @@ export default function PhotoCarousel({ slides, interval = 4000 }: { slides: Sli
           {s.src ? (
             <Image src={s.src} alt={s.title} fill sizes="(max-width: 860px) 100vw, 40vw" style={{ objectFit: "cover" }} priority={k === 0} />
           ) : (
-            <div className="carousel__placeholder">[ {s.title} photo ]</div>
+            <div className={`carousel__stat carousel__stat--${k % 4}`}>
+              <span className="display">{s.stat}</span>
+            </div>
           )}
         </div>
       ))}

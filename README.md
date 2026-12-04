@@ -8,8 +8,9 @@ Almost everything lives in **`content/site.ts`**:
 
 - **Text:** intro, typing words, projects, timeline, links. Anything in `[brackets]` is a placeholder.
 - **Colors:** change `theme` to `navycoral`, `teal`, `cobalt`, `sage`, `terracotta`, `berry`, `graphite` or `midnight`.
-- **Photos:** put images in `public/photos/` and set `src` on a slide (e.g. `"/photos/lab.jpg"`), or `cover` on a project.
-- **Résumé:** add `public/resume.pdf`.
+- **Highlight cards:** the rotating cards next to the intro are `slides`. To show a photo on one, put the image in `public/photos/` and add `src: "/photos/lab.jpg"`.
+- **Screenshots:** set `cover` on a project (e.g. `"/photos/makerlens.png"`).
+- **Résumé:** add a copy without your phone number as `public/resume.pdf` and set `links.resume` to `"/resume.pdf"`. Until then the link opens LinkedIn.
 
 ## Running locally
 

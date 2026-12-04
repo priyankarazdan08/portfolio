@@ -64,7 +64,7 @@ export default function Home() {
         <div className="path card">
           <div className="section-head">
             <h2 className="display">The path so far</h2>
-            <a href={site.links.resume}>Full résumé →</a>
+            <a href={site.links.resume || site.links.linkedin}>Full résumé →</a>
           </div>
           <ol className="path__list">
             {site.path.map((s) => (
