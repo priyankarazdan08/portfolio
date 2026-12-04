@@ -235,7 +235,7 @@ img { display: block; max-width: 100%; }
 .section-dots a[aria-current="true"] i { height: 28px; background: var(--accent); }
 
 @media (min-width: 861px) and (min-height: 700px) {
-  .screen { height: 100svh; }
+  .screen { min-height: 100svh; }
   .screen .hero { flex: 1 1 auto; min-height: 0; }
   .screen .hero__intro { min-height: 0; }
   .screen .hero__photos { height: auto; min-height: 0; }

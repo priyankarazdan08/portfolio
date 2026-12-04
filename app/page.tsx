@@ -52,7 +52,6 @@ export default function Home() {
       <Reveal id="work" label="Selected work">
         <div className="work-head">
           <h2 className="display">Selected work</h2>
-          <p>Hover a project to open it</p>
         </div>
         <ProjectAccordion projects={site.projects} />
       </Reveal>
@@ -76,7 +75,6 @@ export default function Home() {
           </ol>
         </div>
         <WaterRibbon id="contact">
-            <p>Move your cursor through the water</p>
             <h2 className="display">Let&apos;s build something.</h2>
             <div className="water__buttons">
               <a className="btn" href={`mailto:${site.links.email}`}>
