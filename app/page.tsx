@@ -73,26 +73,23 @@ export default function Home() {
             ))}
           </ol>
         </div>
-        <div id="contact" className="water water--static">
-          <div className="water__content">
-            <h2 className="display">Let&apos;s build something.</h2>
-            <div className="water__buttons">
-              <a className="btn" href={`mailto:${site.links.email}`}>
-                Email me
-              </a>
-              <a className="btn" href={site.links.linkedin}>
-                LinkedIn
-              </a>
-              <a className="btn" href={site.links.github}>
-                GitHub
-              </a>
-            </div>
+        <section id="contact" className="contact" aria-label="Contact">
+          <div className="contact__main">
+            <h2 className="display">
+              Have a role, a project or a question? <span>Let&apos;s talk.</span>
+            </h2>
+            <nav className="contact__links" aria-label="Contact links">
+              <a href={`mailto:${site.links.email}`}>Email ↗</a>
+              <a href={site.links.linkedin}>LinkedIn ↗</a>
+              <a href={site.links.github}>GitHub ↗</a>
+              <a href={site.links.resume || site.links.linkedin}>Résumé ↗</a>
+            </nav>
           </div>
-        </div>
-        <footer className="footer">
-          <span>© {new Date().getFullYear()} {site.name}</span>
-          <span>Built with Next.js · Hosted on Vercel</span>
-        </footer>
+          <footer className="contact__foot">
+            <span>© {new Date().getFullYear()} {site.name}</span>
+            <span>Champaign, IL</span>
+          </footer>
+        </section>
       </Reveal>
     </main>
   );
