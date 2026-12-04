@@ -26,20 +26,25 @@ export default function WaterRibbon({ id, children }: { id?: string; children: R
 
     const band = getComputedStyle(wrap).getPropertyValue("--band").trim() || "#12384a";
 
+    // A clean, glassy surface: smooth gradient with soft light, no pattern.
+    const accent = getComputedStyle(wrap).getPropertyValue("--accent").trim() || "#c04b2e";
     const makeTexture = (w: number, h: number) => {
       const c = document.createElement("canvas");
       c.width = w; c.height = h;
       const g = c.getContext("2d")!;
       g.fillStyle = band; g.fillRect(0, 0, w, h);
-      const lg = g.createLinearGradient(0, 0, w, h);
-      lg.addColorStop(0, "rgba(255,255,255,0.10)"); lg.addColorStop(1, "rgba(0,0,0,0.12)");
-      g.fillStyle = lg; g.fillRect(0, 0, w, h);
-      g.strokeStyle = "rgba(255,255,255,0.07)"; g.lineWidth = 2;
-      for (let x = -h; x < w; x += 14) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x + h, h); g.stroke(); }
-      for (let k = 0; k < 14; k++) {
-        g.fillStyle = `rgba(255,255,255,${0.03 + (k % 3) * 0.015})`;
-        g.beginPath(); g.arc((k * 97) % w, (k * 53) % h, 18 + ((k * 13) % 60), 0, Math.PI * 2); g.fill();
-      }
+      const glow = (x: number, y: number, r: number, color: string) => {
+        const rg = g.createRadialGradient(x, y, 0, x, y, r);
+        rg.addColorStop(0, color); rg.addColorStop(1, "rgba(0,0,0,0)");
+        g.fillStyle = rg; g.fillRect(0, 0, w, h);
+      };
+      glow(w * 0.18, h * 0.05, Math.max(w, h) * 0.55, "rgba(255,255,255,0.16)");
+      glow(w * 0.85, h * 1.0, Math.max(w, h) * 0.5, accent + "33");
+      glow(w * 0.55, h * 0.45, Math.max(w, h) * 0.35, "rgba(140,200,230,0.10)");
+      const sheen = g.createLinearGradient(0, 0, 0, h);
+      sheen.addColorStop(0, "rgba(255,255,255,0.10)"); sheen.addColorStop(0.45, "rgba(255,255,255,0)");
+      sheen.addColorStop(1, "rgba(0,0,0,0.10)");
+      g.fillStyle = sheen; g.fillRect(0, 0, w, h);
       return g.getImageData(0, 0, w, h).data;
     };
 
@@ -85,8 +90,11 @@ export default function WaterRibbon({ id, children }: { id?: string; children: R
           let sx = x + (xo >> 3), sy = y + (yo >> 3);
           sx = sx < 0 ? 0 : sx >= w ? w - 1 : sx;
           sy = sy < 0 ? 0 : sy >= h ? h - 1 : sy;
-          const j = (sy * w + sx) * 4, k = i * 4, sh = (xo + yo) >> 2;
-          o[k] = t[j] + sh; o[k + 1] = t[j + 1] + sh; o[k + 2] = t[j + 2] + sh; o[k + 3] = 255;
+          const j = (sy * w + sx) * 4, k = i * 4;
+          const slope = xo + yo;
+          const sh = slope > 0 ? (slope * slope) >> 9 : Math.max(slope >> 3, -40);
+          const lit = sh > 120 ? 120 : sh;
+          o[k] = t[j] + lit; o[k + 1] = t[j + 1] + lit; o[k + 2] = t[j + 2] + lit; o[k + 3] = 255;
         }
       ctx.putImageData(out!, 0, 0);
     };
@@ -114,7 +122,7 @@ export default function WaterRibbon({ id, children }: { id?: string; children: R
       return [((e.clientX - r.left) * W) / r.width, ((e.clientY - r.top) * H) / r.height] as const;
     };
     const onMove = (e: PointerEvent) => { const [x, y] = pt(e); drop(x, y, 3, 220); };
-    const onDown = (e: PointerEvent) => { const [x, y] = pt(e); drop(x, y, 9, 1100); };
+    const onDown = (e: PointerEvent) => { const [x, y] = pt(e); drop(x, y, 8, 650); };
     wrap.addEventListener("pointermove", onMove);
     wrap.addEventListener("pointerdown", onDown);
 
