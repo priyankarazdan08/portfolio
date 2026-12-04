@@ -89,14 +89,17 @@ img { display: block; max-width: 100%; }
   flex: 7 1 600px; min-width: 0; min-height: 640px; padding: 56px;
   display: flex; flex-direction: column; justify-content: space-between; gap: 48px;
 }
+.hero__intro { position: relative; overflow: hidden; flex-basis: 100%; }
+.hero__intro > :not(.synapses) { position: relative; z-index: 1; }
+.synapses { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
 .hero__intro .pill { align-self: flex-start; }
-.hero h1 { margin: 0; font-weight: 600; font-size: clamp(52px, 7.4vw, 120px); line-height: 0.95; letter-spacing: -0.05em; }
-.hero__typed { margin: 20px 0 0; font-weight: 600; font-size: clamp(26px, 3.2vw, 48px); line-height: 1.1; letter-spacing: -0.035em; color: var(--faint); white-space: nowrap; }
+.hero h1 { margin: 0; font-weight: 600; font-size: clamp(60px, 11.5vw, 196px); line-height: 0.95; letter-spacing: -0.05em; }
+.hero__typed { margin: 24px 0 0; font-weight: 600; font-size: clamp(28px, 4.4vw, 68px); line-height: 1.1; letter-spacing: -0.035em; color: var(--faint); white-space: nowrap; }
 .hero__typed em { font-style: normal; color: var(--accent); }
 .caret { display: inline-block; width: 4px; height: 0.78em; border-radius: 2px; background: var(--accent); margin-left: 4px; vertical-align: -0.04em; animation: blink 1.06s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 .hero__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; }
-.hero__bottom p { margin: 0; max-width: 440px; font-size: 18px; line-height: 1.6; color: var(--body); }
+.hero__bottom p { margin: 0; max-width: 520px; font-size: 20px; line-height: 1.6; color: var(--body); }
 .hero__photos { flex: 5 1 420px; height: 640px; }
 
 /* ── Carousel ─────────────────────────────────────────────── */
@@ -199,6 +202,7 @@ img { display: block; max-width: 100%; }
 @media (max-width: 860px) {
   .page { padding: 16px; }
   .hero__intro { min-height: 0; padding: 32px; gap: 36px; }
+  .hero__typed { font-size: 6vw; }
   .hero__photos { height: 460px; }
   .accordion { flex-direction: column; height: auto; }
   .panel, .panel.is-open { flex: none; }

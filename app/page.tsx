@@ -1,7 +1,7 @@
 import { site } from "@/content/site";
 import Header from "@/components/Header";
 import Typing from "@/components/Typing";
-import PhotoCarousel from "@/components/PhotoCarousel";
+import Synapses from "@/components/Synapses";
 import ProjectAccordion from "@/components/ProjectAccordion";
 import WaterRibbon from "@/components/WaterRibbon";
 import Reveal from "@/components/Reveal";
@@ -18,11 +18,12 @@ export default function Home() {
     <main className="snap-page">
       <SectionDots sections={sections} />
 
-      {/* Screen 1: intro + photo carousel */}
+      {/* Screen 1: full-width intro over a moving synapse network */}
       <Reveal id="home" label="Intro" startVisible>
         <Header />
         <div className="hero">
           <div className="hero__intro card">
+            <Synapses />
             <p className="pill">
               <span className="dot" aria-hidden="true" />
               {site.status}
@@ -43,9 +44,6 @@ export default function Home() {
                 See my work ↓
               </a>
             </div>
-          </div>
-          <div className="hero__photos">
-            <PhotoCarousel slides={site.slides} />
           </div>
         </div>
       </Reveal>
