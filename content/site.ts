@@ -23,13 +23,13 @@ export const site = {
   firstName: "Priyanka",
   url: "http://localhost:3000", // used for local previews; Vercel fills in the real address automatically
   description:
-    "Priyanka Razdan is a computer science student at UIUC building AI, computer vision and digital health software.",
+    "Priyanka Razdan is a computer science student at UIUC building AI features for digital health.",
 
   status: "Open to Summer 2027 SWE internships",
-  intro: "CS student at UIUC building AI features for digital health, computer vision apps and research tools.",
+  intro: "CS student at UIUC building AI features for digital health at the Lifestyles Lab.",
 
   // The words that type and erase after “I'm …”
-  typing: ["a software engineer", "an AI researcher", "an iOS developer", "a CS student at UIUC", "a builder"],
+  typing: ["a software engineer", "an AI researcher", "a consultant", "a CS student at UIUC", "a builder"],
 
   links: {
     email: "priyankarazdan@icloud.com",
@@ -40,10 +40,9 @@ export const site = {
 
   // The rotating cards next to the intro. Add `src: "/photos/…"` to any card to show a photo instead.
   slides: [
-    { stat: "91.9%", title: "MakerLens", caption: "mAP on my YOLOv8s model, spotting Arduino parts in real time at 30 FPS on iPhone." },
     { stat: "Co-author", title: "Lifestyles Lab · Ohio State", caption: "Systems paper evaluating an AI health-coaching chatbot for cancer survivors (in review)." },
-    { stat: "MIT CSAIL", title: "Mantis AI Rising Scholars", caption: "Built React and Next.js interfaces for exploring AI-generated scientific connections." },
-    { stat: "<100 ns", title: "MIT Beaver Works", caption: "Latency of the FPGA hazard-detection engine I built with a spiking neural network." },
+    { stat: "3.5 yrs", title: "Mathnasium", caption: "Lead Instructor guiding instructors and K–12 students." },
+    { stat: "B2B", title: "Illinois Business Consulting", caption: "Go-to-market strategy for a bilingual language services firm." },
   ] as Slide[],
 
   projects: [
@@ -65,54 +64,37 @@ export const site = {
       ],
     },
     {
-      slug: "makerlens",
-      title: "MakerLens",
-      kind: "iOS · Computer vision",
+      slug: "illinois-business-consulting",
+      title: "Consulting",
+      kind: "Strategy · IBC",
       summary:
-        "An iOS app that teaches Arduino through AI-powered lessons and real-time circuit analysis with the camera.",
+        "Go-to-market strategy for a bilingual English–Spanish language services firm, through Illinois Business Consulting.",
       cover: "",
-      role: "Solo developer",
-      team: "Independent project",
-      timeline: "Feb – Dec 2025",
-      tools: "SwiftUI · Firebase · YOLOv8 · Core ML",
+      role: "Consultant",
+      team: "Illinois Business Consulting",
+      timeline: "Sep 2026 – now",
+      tools: "Market research · Client interviews · Positioning",
       sections: [
-        { heading: "The idea", body: "Learning electronics is easier when the app can see your circuit. MakerLens points the iPhone camera at an Arduino build and teaches through interactive, AI-powered lessons." },
-        { heading: "What I built", body: "I trained a custom YOLOv8s model on 2,121+ labeled images, reaching 91.9% mAP for real-time Arduino component detection at 30 FPS on the iPhone Neural Engine. The backend is a Firestore design with normalized data models, atomic batch writes, caching and progress tracking across 25+ lessons." },
-        { heading: "What I learned", body: "[The hardest part: collecting and labeling data, getting the model fast enough on-device, or designing the lessons.]" },
+        { heading: "The client", body: "A bilingual English–Spanish language services firm looking for the right markets and message to grow." },
+        { heading: "What I did", body: "I evaluated market sectors against market need, purchasing potential and access to decision-makers. I also ran competitor benchmarking and client interviews to shape customer segmentation, B2B positioning and messaging, and outreach collateral." },
+        { heading: "What I learned", body: "[A takeaway: working with a real client, turning interviews into strategy, or presenting recommendations.]" },
       ],
     },
     {
-      slug: "gals-decision-engine",
-      title: "GALS Engine",
-      kind: "Hardware · Neural nets",
+      slug: "mathnasium",
+      title: "Mathnasium",
+      kind: "Teaching · Leadership",
       summary:
-        "A GALS CPU integrated with a spiking neural network for real-time hazard detection on an FPGA.",
+        "Three and a half years as a Lead Instructor, guiding instructors and K–12 students and keeping families in the loop.",
       cover: "",
-      role: "Capstone team member",
-      team: "MIT Beaver Works Summer Institute",
-      timeline: "July – Aug 2025",
-      tools: "Verilog · Python · FPGA · KITTI",
+      role: "Lead Instructor",
+      team: "Mathnasium · Schaumburg, IL",
+      timeline: "Feb 2023 – Aug 2026",
+      tools: "Workshops · Lectures · Mentoring",
       sections: [
-        { heading: "The goal", body: "Detect road hazards in real time on low-power hardware by pairing a globally asynchronous, locally synchronous (GALS) CPU with a spiking neural network." },
-        { heading: "What I built", body: "Asynchronous processing modules in Verilog that reached sub-100 ns latency and 40% lower power through event-driven computation. I also trained and deployed an SNN on the KITTI autonomous-driving dataset in Python, using spike-timing-dependent plasticity for temporal pattern recognition." },
-        { heading: "What I learned", body: "[What surprised you about designing hardware and neural networks together.]" },
-      ],
-    },
-    {
-      slug: "mantis-ai",
-      title: "Mantis AI",
-      kind: "Research · Web",
-      summary:
-        "Responsive research interfaces for visualizing and exploring AI-generated scientific connections.",
-      cover: "",
-      role: "Rising Scholars intern",
-      team: "Dr. Manolis Kellis's group, MIT CSAIL",
-      timeline: "Nov 2025 – Jan 2026",
-      tools: "React · Next.js · Zustand · Python",
-      sections: [
-        { heading: "The research", body: "Mantis studies AI systems for cross-domain knowledge discovery: finding connections between ideas across scientific fields." },
-        { heading: "What I built", body: "Responsive interfaces in React, Next.js, Zustand and Python that let researchers visualize and explore the AI-generated connections." },
-        { heading: "What I learned", body: "[A takeaway about building tools for researchers.]" },
+        { heading: "The role", body: "I supported and guided instructors in teaching K–12 students through workshops, lectures and worked examples." },
+        { heading: "What I did", body: "I was a key communicator between guardians, students and the center, keeping everyone aligned on each student's growth and engagement." },
+        { heading: "What I learned", body: "Leadership, communication and patience, from years of customer-facing work. [Add a moment or student you're proud of.]" },
       ],
     },
   ],
