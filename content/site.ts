@@ -21,7 +21,7 @@ export const site = {
 
   name: "Priyanka Razdan",
   firstName: "Priyanka",
-  url: "https://priyanka-portfolio.vercel.app", // update after you deploy
+  url: "https://portfolio.vercel.app", // replace with your real Vercel URL after deploying
   description:
     "Priyanka Razdan is a computer science student at UIUC building AI, computer vision and digital health software.",
 

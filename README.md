@@ -1,4 +1,4 @@
-# priyanka-portfolio
+# Priyanka Razdan — Portfolio
 
 My personal portfolio, built with Next.js and deployed on Vercel.
 
