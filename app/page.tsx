@@ -3,7 +3,6 @@ import Header from "@/components/Header";
 import Typing from "@/components/Typing";
 import Synapses from "@/components/Synapses";
 import ProjectAccordion from "@/components/ProjectAccordion";
-import WaterRibbon from "@/components/WaterRibbon";
 import Reveal from "@/components/Reveal";
 import SectionDots from "@/components/SectionDots";
 
@@ -74,7 +73,8 @@ export default function Home() {
             ))}
           </ol>
         </div>
-        <WaterRibbon id="contact">
+        <div id="contact" className="water water--static">
+          <div className="water__content">
             <h2 className="display">Let&apos;s build something.</h2>
             <div className="water__buttons">
               <a className="btn" href={`mailto:${site.links.email}`}>
@@ -87,7 +87,8 @@ export default function Home() {
                 GitHub
               </a>
             </div>
-        </WaterRibbon>
+          </div>
+        </div>
         <footer className="footer">
           <span>© {new Date().getFullYear()} {site.name}</span>
           <span>Built with Next.js · Hosted on Vercel</span>
