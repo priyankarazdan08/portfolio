@@ -21,7 +21,7 @@ export const site = {
 
   name: "Priyanka Razdan",
   firstName: "Priyanka",
-  url: "https://portfolio.vercel.app", // replace with your real Vercel URL after deploying
+  url: "http://localhost:3000", // used for local previews; Vercel fills in the real address automatically
   description:
     "Priyanka Razdan is a computer science student at UIUC building AI, computer vision and digital health software.",
 
