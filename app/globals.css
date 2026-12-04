@@ -221,7 +221,7 @@ img { display: block; max-width: 100%; }
   .case__cover { height: 300px; }
 }
 
-/* ── One section per screen (laptops & desktops) ──────────── */
+/* ── Full-screen sections (laptops & desktops), normal scrolling ── */
 .screen { display: flex; flex-direction: column; gap: 12px; padding: 24px 32px; max-width: 1600px; margin: 0 auto; }
 .screen .header { padding-bottom: 12px; }
 .work-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; padding: 16px 8px 8px; }
@@ -235,8 +235,7 @@ img { display: block; max-width: 100%; }
 .section-dots a[aria-current="true"] i { height: 28px; background: var(--accent); }
 
 @media (min-width: 861px) and (min-height: 700px) {
-  html:has(.snap-page) { scroll-snap-type: y mandatory; }
-  .screen { height: 100svh; scroll-snap-align: start; }
+  .screen { height: 100svh; }
   .screen .hero { flex: 1 1 auto; min-height: 0; }
   .screen .hero__intro { min-height: 0; }
   .screen .hero__photos { height: auto; min-height: 0; }
