@@ -26,7 +26,7 @@ export const site = {
     "Priyanka Razdan is a computer science student at UIUC building AI features for digital health.",
 
   status: "Open to Summer 2027 SWE internships",
-  intro: "CS student at UIUC building AI features for digital health at the Lifestyles Lab.",
+  intro: "CS @ UIUC",
 
   // The words that type and erase after “I'm …”
   typing: ["a software engineer", "an AI researcher", "a consultant", "a CS student at UIUC", "a builder"],
