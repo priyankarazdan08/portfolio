@@ -230,6 +230,9 @@ img { display: block; max-width: 100%; }
   .case__cover { height: 300px; }
 }
 
+.hero__bottom .hero__intro-text { font-size: 16px; line-height: 1.65; max-width: 640px; }
+.hero__intro-text a { color: var(--accent); font-weight: 500; }
+
 /* ── Panel details ─────────────────────────────────────────── */
 .panel__text .panel__meta { margin: 10px 0 0; font-size: 15px; font-weight: 500; opacity: 0.9; }
 .panel__bullets { margin: 18px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px; line-height: 1.55; max-width: 460px; }

@@ -38,7 +38,14 @@ export default function Home() {
               </p>
             </div>
             <div className="hero__bottom">
-              <p>{site.intro}</p>
+              <p className="hero__intro-text">
+                {site.intro.split(site.links.email).map((part, i, arr) => (
+                  <span key={i}>
+                    {part}
+                    {i < arr.length - 1 && <a href={`mailto:${site.links.email}`}>{site.links.email}</a>}
+                  </span>
+                ))}
+              </p>
               <a className="btn btn-dark" href="#work">
                 See my work ↓
               </a>
