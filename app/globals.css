@@ -148,7 +148,7 @@ img { display: block; max-width: 100%; }
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 .panel__text { flex: 1 1 360px; padding: 48px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-width: 0; }
 .panel__text small { font-size: 14px; font-weight: 500; opacity: 0.85; }
-.panel__text h3 { margin: 0 0 16px; font-size: 56px; font-weight: 600; line-height: 0.95; letter-spacing: -0.045em; }
+.panel__text h3 { margin: 0; font-size: 56px; font-weight: 600; line-height: 0.95; letter-spacing: -0.045em; }
 .panel__text p { margin: 0; font-size: 17px; line-height: 1.6; opacity: 0.9; max-width: 400px; }
 .panel__text .btn { margin-top: 24px; background: #fff; color: var(--text); align-self: flex-start; }
 .panel__shot { flex: 1 1 360px; margin: 16px; border-radius: 22px; background: rgba(255, 255, 255, 0.16); overflow: hidden; display: flex; align-items: center; justify-content: center; font-size: 13px; }
@@ -229,6 +229,13 @@ img { display: block; max-width: 100%; }
   .water__content { padding: 40px 24px; }
   .case__cover { height: 300px; }
 }
+
+/* ── Panel details ─────────────────────────────────────────── */
+.panel__text .panel__meta { margin: 10px 0 0; font-size: 15px; font-weight: 500; opacity: 0.9; }
+.panel__bullets { margin: 18px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px; line-height: 1.55; max-width: 460px; }
+.panel__bullets li::marker { color: rgba(255,255,255,0.6); }
+.panel__shot { position: relative; overflow: hidden; }
+.panel__art { width: 78%; max-width: 360px; height: auto; }
 
 /* ── Timeline: big outlined years ──────────────────────────── */
 .years { border-radius: 32px; background: var(--tint, var(--soft)); padding: 48px 56px; }

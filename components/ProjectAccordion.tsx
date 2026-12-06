@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import PanelArt from "./PanelArt";
 import { useState } from "react";
 import type { Project } from "@/content/site";
 
@@ -29,17 +29,19 @@ export default function ProjectAccordion({ projects }: { projects: Project[] }) 
               </small>
               <div>
                 <h3 className="display">{p.title}</h3>
-                <p>{p.summary}</p>
-                <Link className="btn" href={`/work/${p.slug}`}>
-                  View case study →
-                </Link>
+                <p className="panel__meta">{p.meta}</p>
+                <ul className="panel__bullets">
+                  {p.bullets.map((b) => (
+                    <li key={b}>{b}</li>
+                  ))}
+                </ul>
               </div>
             </div>
             <div className="panel__shot">
               {p.cover ? (
-                <Image src={p.cover} alt={`${p.title} screenshot`} width={900} height={700} />
+                <Image src={p.cover} alt={`${p.title}`} fill sizes="(max-width: 860px) 100vw, 45vw" style={{ objectFit: "cover", objectPosition: "center 35%" }} />
               ) : (
-                <span>[ screenshot ]</span>
+                <PanelArt kind={p.slug} />
               )}
             </div>
           </div>

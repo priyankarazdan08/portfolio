@@ -48,6 +48,8 @@ export const site = {
   projects: [
     {
       slug: "healthy-hearts",
+      meta: "AI/ML Research Assistant · June 2026 – now",
+      bullets: ["Contributing to AI-powered features for a digital health app designed to improve cardiovascular outcomes for cancer survivors.", "Collaborating with a computer science professor and oncology researchers at the Ohio State University Comprehensive Cancer Center to enhance intelligent health-monitoring tools.", "Helping implement AI-driven functionality and data processing for cardiovascular health tracking and personalized recommendations.", "Ran large-scale testing of the AI chatbot, finding edge cases and documenting issues to improve accuracy, reliability and user experience."],
       title: "Healthy Hearts",
       kind: "Research · AI",
       summary:
@@ -65,11 +67,13 @@ export const site = {
     },
     {
       slug: "illinois-business-consulting",
+      meta: "Consultant · Sep 2026 – now",
+      bullets: ["Advising a bilingual English–Spanish language services firm on go-to-market strategy, evaluating three candidate market sectors against market need, purchasing potential and access to decision-makers.", "Conducting competitor benchmarking and client interviews to develop customer segmentation, B2B positioning and messaging, and outreach collateral."],
       title: "Consulting",
       kind: "Strategy · IBC",
       summary:
         "Go-to-market strategy for a bilingual English–Spanish language services firm, through Illinois Business Consulting.",
-      cover: "",
+      cover: "/photos/ibc-team.jpg",
       role: "Consultant",
       team: "Illinois Business Consulting",
       timeline: "Sep 2026 – now",
@@ -82,6 +86,8 @@ export const site = {
     },
     {
       slug: "mathnasium",
+      meta: "Lead Instructor · Feb 2023 – Aug 2026",
+      bullets: ["Supported and guided instructors while teaching K–12 students through personalized math instruction.", "Acted as a key communicator between guardians, students and the center to foster student growth and engagement.", "Developed strong leadership, communication and interpersonal skills through fast-paced educational and customer-facing work."],
       title: "Mathnasium",
       kind: "Teaching · Leadership",
       summary:
@@ -102,9 +108,9 @@ export const site = {
   // The timeline, grouped by the year each role started.
   path: [
     { year: "2023", when: "Feb 2023 – Aug 2026", role: "Lead Instructor", org: "Mathnasium" },
-    { year: "2025", when: "Summer 2025", role: "Capstone", org: "MIT Beaver Works" },
+    { year: "2025", when: "Jul – Aug 2025", role: "Student Researcher", org: "MIT Beaver Works" },
     { year: "2025", when: "Nov 2025 – Jan 2026", role: "Rising Scholar", org: "Mantis AI · MIT CSAIL" },
-    { year: "2026", when: "June 2026 – now", role: "Student Researcher", org: "Lifestyles Lab · Ohio State" },
+    { year: "2026", when: "June 2026 – now", role: "AI/ML Research Assistant", org: "The Ohio State University" },
     { year: "2026", when: "Sep 2026 – now", role: "Consultant", org: "Illinois Business Consulting" },
   ],
 };
