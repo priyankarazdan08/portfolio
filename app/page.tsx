@@ -9,10 +9,8 @@ import SectionDots from "@/components/SectionDots";
 const sections = [
   { id: "home", label: "Intro" },
   { id: "work", label: "Selected work" },
-  { id: "path", label: "Experience and contact" },
+  { id: "projects", label: "Projects and contact" },
 ];
-
-const years = Array.from(new Set(site.path.map((p) => p.year)));
 
 export default function Home() {
   return (
@@ -57,29 +55,33 @@ export default function Home() {
         <ProjectAccordion projects={site.projects} />
       </Reveal>
 
-      {/* Screen 3: timeline + water ribbon */}
-      <Reveal id="path" label="Experience and contact">
+      {/* Screen 3: projects + contact */}
+      <Reveal id="projects" label="Projects and contact">
         <div className="years">
           <div className="years__head">
-            <h2 className="display">The path so far</h2>
-            <a href={site.links.resume || site.links.linkedin}>Full résumé →</a>
+            <h2 className="display">Projects</h2>
+            <a href={site.links.github}>All on GitHub →</a>
           </div>
           <div className="years__cols">
-            {years.map((y) => (
-              <div key={y} className="years__col">
-                <span className="years__num display" aria-hidden="true">{y}</span>
-                <h3 className="sr-only">{y}</h3>
-                {site.path
-                  .filter((p) => p.year === y)
-                  .map((p) => (
-                    <div key={p.role} className="years__item">
-                      <p className="years__role">{p.role}</p>
-                      <p className="years__org">
-                        {p.org} · {p.when}
-                      </p>
-                    </div>
+            {site.builds.map((b, i) => (
+              <article key={b.title} className="years__col">
+                <span className="years__num display" aria-hidden="true">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <h3 className="build__title">
+                  {b.title}
+                  <span className={`badge badge--${b.status}`}>{b.status === "live" ? "Live" : "In progress"}</span>
+                </h3>
+                <p className="build__summary">{b.summary}</p>
+                <p className="build__tags">{b.tags.join(" · ")}</p>
+                <div className="build__links">
+                  {b.links.map((l) => (
+                    <a key={l.url} href={l.url}>
+                      {l.label} ↗
+                    </a>
                   ))}
-              </div>
+                </div>
+              </article>
             ))}
           </div>
         </div>

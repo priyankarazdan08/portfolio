@@ -10,7 +10,7 @@ export default function Header({ home = true }: { home?: boolean }) {
       </Link>
       <nav aria-label="Main">
         <a href={`${base}#work`}>Work</a>
-        <a href={`${base}#path`}>Experience</a>
+        <a href={`${base}#projects`}>Projects</a>
         <a href={`${base}#contact`} className="is-accent">
           Contact
         </a>

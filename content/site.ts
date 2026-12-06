@@ -111,7 +111,35 @@ export const site = {
     },
   ],
 
-  // The timeline, grouped by the year each role started.
+  // Side projects, shown as big outlined numbers. status: "live" or "progress".
+  builds: [
+    {
+      title: "MakerLens",
+      status: "progress",
+      summary: "An iOS app that teaches Arduino with AI-powered lessons and spots circuit parts in real time through the camera.",
+      tags: ["SwiftUI", "Core ML", "YOLOv8", "Firebase"],
+      links: [{ label: "GitHub", url: "https://github.com/priyankarazdan08/makerLensMobile" }],
+    },
+    {
+      title: "RecallRush",
+      status: "live",
+      summary: "An active-recall study game: AI turns your notes into a skill tree and typing drills, then adapts each round to your weak spots. I built the game engine on a team of six.",
+      tags: ["Next.js", "TypeScript", "Supabase", "OpenRouter"],
+      links: [
+        { label: "Try it live", url: "https://recallrush-gamma.vercel.app/welcome" },
+        { label: "GitHub", url: "https://github.com/priyankarazdan08/RecallRush" },
+      ],
+    },
+    {
+      title: "GALS Engine",
+      status: "progress",
+      summary: "An asynchronous CPU paired with a spiking neural network for real-time hazard detection on an FPGA. Team project, MIT Beaver Works.",
+      tags: ["Verilog", "Python", "FPGA"],
+      links: [{ label: "GitHub", url: "https://github.com/blueLiner33/ASYNC_CPU" }],
+    },
+  ],
+
+  // The timeline (not shown right now), grouped by the year each role started.
   path: [
     { year: "2023", when: "Feb 2023 – Aug 2026", role: "Lead Instructor", org: "Mathnasium" },
     { year: "2025", when: "Jul – Aug 2025", role: "Student Researcher", org: "MIT Beaver Works" },

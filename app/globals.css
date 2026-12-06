@@ -251,6 +251,18 @@ img { display: block; max-width: 100%; }
 .years__org { margin: 4px 0 0; font-size: 15px; color: var(--tint-ink, var(--body)); }
 @media (max-width: 860px) { .years { padding: 32px; } .years__num { font-size: 88px; } }
 
+.build__title { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 22px; font-weight: 600; }
+.build__summary { margin: 0; font-size: 15px; line-height: 1.55; color: var(--tint-ink, var(--body)); }
+.build__tags { margin: 0; font-size: 14px; color: var(--tint-ink, var(--body)); }
+.build__links { display: flex; flex-wrap: wrap; gap: 18px; }
+.build__links a { font-size: 14px; font-weight: 600; color: var(--text); min-height: 32px; display: inline-flex; align-items: center; }
+.badge { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; }
+.badge--live { background: #ddf5e8; color: #0f5132; }
+.badge--live::before { background: #22a06b; }
+.badge--progress { background: #fff4d6; color: #6b4e00; }
+.badge--progress::before { background: #e0a800; }
+
 /* ── Contact (minimal) ─────────────────────────────────────── */
 .contact { flex: 1 1 auto; min-height: 380px; margin-top: 32px; padding: 56px 24px 24px; border-top: 2px solid var(--text); display: flex; flex-direction: column; justify-content: space-between; gap: 40px; }
 .contact__main { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; }
