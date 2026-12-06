@@ -38,10 +38,18 @@ export default function ProjectAccordion({ projects }: { projects: Project[] }) 
               </div>
             </div>
             <div className="panel__shot">
-              {p.cover ? (
-                <Image src={p.cover} alt={`${p.title}`} fill sizes="(max-width: 860px) 100vw, 45vw" style={{ objectFit: "cover", objectPosition: "center 35%" }} />
+              {p.cover.startsWith("http") ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={p.cover} alt={`${p.title}`} loading="lazy" className="panel__img" />
+              ) : p.cover ? (
+                <Image src={p.cover} alt={`${p.title}`} fill sizes="(max-width: 860px) 100vw, 45vw" style={{ objectFit: "cover", objectPosition: "center 40%" }} />
               ) : (
                 <PanelArt kind={p.slug} />
+              )}
+              {p.credit && (
+                <a className="panel__credit" href={p.creditUrl}>
+                  {p.credit}
+                </a>
               )}
             </div>
           </div>

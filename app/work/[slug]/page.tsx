@@ -45,7 +45,10 @@ export default async function CaseStudy({ params }: { params: Promise<Params> })
           </dl>
         </div>
         <div className="case__cover">
-          {p.cover ? (
+          {p.cover.startsWith("http") ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={p.cover} alt={`${p.title} cover`} />
+          ) : p.cover ? (
             <Image src={p.cover} alt={`${p.title} cover`} width={1600} height={900} priority />
           ) : (
             <span>[ hero image or demo video ]</span>

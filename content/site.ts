@@ -54,7 +54,9 @@ export const site = {
       kind: "Research · AI",
       summary:
         "AI-powered features, including a health-coaching chatbot, for a digital health app designed for cancer survivors.",
-      cover: "", // e.g. "/photos/healthy-hearts.png"
+      cover: "https://commons.wikimedia.org/wiki/Special:FilePath/The_James_Cancer_Hospital.JPG?width=1280",
+      credit: "Photo: Nihaochan, Wikimedia Commons",
+      creditUrl: "https://commons.wikimedia.org/wiki/File:The_James_Cancer_Hospital.JPG",
       role: "Student Researcher",
       team: "Lifestyles Lab · OSU Comprehensive Cancer Center",
       timeline: "June 2026 – now",
@@ -74,6 +76,8 @@ export const site = {
       summary:
         "Go-to-market strategy for a bilingual English–Spanish language services firm, through Illinois Business Consulting.",
       cover: "/photos/ibc-team.jpg",
+      credit: "",
+      creditUrl: "",
       role: "Consultant",
       team: "Illinois Business Consulting",
       timeline: "Sep 2026 – now",
@@ -92,7 +96,9 @@ export const site = {
       kind: "Teaching · Leadership",
       summary:
         "Three and a half years as a Lead Instructor, guiding instructors and K–12 students and keeping families in the loop.",
-      cover: "",
+      cover: "/photos/math-night.jpg",
+      credit: "",
+      creditUrl: "",
       role: "Lead Instructor",
       team: "Mathnasium · Schaumburg, IL",
       timeline: "Feb 2023 – Aug 2026",
