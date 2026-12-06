@@ -230,7 +230,7 @@ img { display: block; max-width: 100%; }
   .case__cover { height: 300px; }
 }
 
-.hero__bottom .hero__intro-text { font-size: 16px; line-height: 1.65; max-width: 640px; }
+.hero__bottom .hero__intro-text { font-size: 16px; line-height: 1.65; max-width: 880px; }
 .hero__intro-text a { color: var(--accent); font-weight: 500; }
 
 /* ── Panel details ─────────────────────────────────────────── */
